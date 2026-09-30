@@ -39,7 +39,7 @@ PKDP provides two primary subcommands:
 ### Architecture Arguments
 | Parameter | Type | Default | Description |
 | :--- | :--- | :--- | :--- |
-| `--conv_kernel_size` | `int ...`| `5 11 21` | Parallel multi-scale 1D convolution kernel sizes for the polygenic main path. |
+| `--conv_kernel_size` | `int ...`| `11 11 11` | Cascaded 1D convolution kernel sizes for the polygenic main path. |
 | `--main_channels` | `int ...`| `64 32 32`| Number of feature channels across the 3 convolutional residual blocks. |
 | `--fc_units` | `int ...`| `128 64` | Hidden dimensions in fully connected prediction head. |
 | `--dropout` | `float` | `0.2` | Dropout rate for regularization in FC layers. |
