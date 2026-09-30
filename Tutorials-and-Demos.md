@@ -17,20 +17,21 @@ PKDP includes 3 simulated benchmark datasets located in `demo/`, representing th
 ## 2. Step-by-Step Walkthrough
 
 ### Step 1: Model Training
-Train a PKDP model for Demo 3 using the GPU:
+Train a PKDP model for Demo 3 using 5-fold cross-validation on the GPU:
 
 ```bash
-# Standard training with hyperparameter search (default 50 trials)
+# Standard training with 5-fold cross-validation
 python PKDP.py train \
     --train_phe demo/demo3_train_phe.csv \
     --geno demo/demo3_train_geno.csv \
     --prior_features_file demo/demo3_prior_features.txt \
     --output_path results_demo3/ \
     --prefix demo3 \
+    --cv_folds 5 \
     --epochs 100 \
     --device cuda
 
-# Fast execution (skipping Optuna search, runs in ~2 seconds)
+# Fast execution with 5-fold cross-validation (skipping Optuna search)
 python PKDP.py train \
     --train_phe demo/demo3_train_phe.csv \
     --geno demo/demo3_train_geno.csv \
@@ -38,6 +39,7 @@ python PKDP.py train \
     --output_path results_demo3/ \
     --prefix demo3 \
     --optuna_trials 0 \
+    --cv_folds 5 \
     --epochs 50 \
     --device cuda
 ```
