@@ -23,8 +23,6 @@ PKDP is a deep learning framework designed for genomic selection (GS). It integr
   - Demo 1: Additive genetic architecture and LD
   - Demo 2: Additive, dominance, and LD
   - Demo 3: Additive, non-linear epistasis, and LD
-- [Release Notes](Release-Notes)
-  - v0.1.5 highlights and benchmarks
 
 ---
 
